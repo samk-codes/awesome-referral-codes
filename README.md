@@ -21,6 +21,7 @@ See also: [AI app referral codes](https://bestreferrallinks.com/ai-app-referral-
 - **River**: code `C5CJISTX`. Up to $100 in bitcoin as you buy ($5 at $100, $15 more at $1,000, $80 more at $10,000). [Details](https://bestreferrallinks.com/river-invite-code)
 - **Coinbase**: code `9PBNMCW`. $20 in Bitcoin after a qualifying purchase, per the official invite. [Details](https://bestreferrallinks.com/coinbase-referral-code)
 - **MetaMask Rewards**: code `Q6VNV2` — Season 1 has ended, so this code can no longer earn that referral reward. Check MetaMask Rewards for any current campaign. [Details](https://bestreferrallinks.com/metamask-referral-code)
+- **Pump.fun**: code `VipGoat`. Any valid referral code, including this one, sets the app/web Platform Fee at 0.40% instead of 0.45% with no code ([official fees](https://pump.fun/docs/fees), checked Nov 27, 2026). Opening a link does not apply the code; confirm it is linked in pump.fun. 18+. This is my own referral code. [Details](https://bestreferrallinks.com/pumpfun-referral-code)
 
 ## Pack apps
 - **CrownCards**: code `CX8LLCSQ`. Bonus pack for eligible new users; confirm the current pack in the app before your first deposit. 18+. [Details](https://bestreferrallinks.com/crowncards-referral-code)
