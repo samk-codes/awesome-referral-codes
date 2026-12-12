@@ -18,6 +18,7 @@ See also: [AI app referral codes](https://bestreferrallinks.com/ai-app-referral-
 ## Crypto
 - **Gemini**: code `ak7mapfd`. Official terms (reviewed Nov 27, 2026): $50 after at least $100 in qualifying trades in your first 30 days (US, Hong Kong, New Zealand). New users; ID verification. Paid 32 days after sign-up. [Details](https://bestreferrallinks.com/gemini-referral-code)
 - **Kraken**: code `g2s2jjgd`. Randomized crypto reward (lootbox); a deposit is required. Confirm current terms in the app. [Details](https://bestreferrallinks.com/kraken-referral-code)
+- **Kraken Pro**: code `zkfk89zt`. Kraken Pro app invite. Official help (last updated Sep 2, 2026): bonus after a cash deposit and crypto trades within 30 days; the app shows the amount and thresholds. New users only. [Details](https://bestreferrallinks.com/kraken-pro-referral-code)
 - **River**: code `C5CJISTX`. Up to $100 in bitcoin as you buy ($5 at $100, $15 more at $1,000, $80 more at $10,000). [Details](https://bestreferrallinks.com/river-invite-code)
 - **Coinbase**: code `9PBNMCW`. $20 in Bitcoin after a qualifying purchase, per the official invite. [Details](https://bestreferrallinks.com/coinbase-referral-code)
 - **MetaMask Rewards**: code `Q6VNV2` — Season 1 has ended, so this code can no longer earn that referral reward. Check MetaMask Rewards for any current campaign. [Details](https://bestreferrallinks.com/metamask-referral-code)
@@ -76,7 +77,7 @@ See also: [AI app referral codes](https://bestreferrallinks.com/ai-app-referral-
 
 
 ## Investing
-- **Public**: $100 in a stock or ETF of your choice after a $1,000 deposit. [Details](https://bestreferrallinks.com/public-referral-link)
+- **Public**: code `bmass`. $100 in a stock or ETF of your choice after approval and a one-time deposit of $1,000 or more, per Public's referral terms (checked Dec 10, 2026). New customers only; claim within 30 days, 12-month hold applies. [Details](https://bestreferrallinks.com/public-referral-link)
 - **Robinhood**: a free stock, picked at random. [Details](https://bestreferrallinks.com/robinhood-referral-link)
 
 ## Rides
